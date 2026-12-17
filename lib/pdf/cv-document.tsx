@@ -459,7 +459,7 @@ function createStyles(theme: ReturnType<typeof getTemplateTheme>) {
       gap: 16,
     },
     languageItem: {
-      width: "45%",
+      width: "30%",
       flexDirection: "row",
       alignItems: "center",
       gap: 4,
